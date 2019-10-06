@@ -1,1 +1,1 @@
-Welcome to the TrMenu wiki!
+# Wiki Page: https://arasple.gitbook.io/trmenu

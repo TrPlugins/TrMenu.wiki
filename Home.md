@@ -1,1 +1,1 @@
-# Wiki Page: https://arasple.gitbook.io/trmenu
+http://trmenu.trixey.cc/
